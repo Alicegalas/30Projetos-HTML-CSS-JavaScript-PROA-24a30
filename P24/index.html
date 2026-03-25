@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7"><meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="landingPage design">
+    <meta name="keywords" content="landingPage design">
+    <meta name="author" content="Alice Ferreira Galas">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Plantas Design</title>
+</head>
+<body>
+   <div class="wrapper">
+    <div class="left-col">
+        <img src="img/logo.png" class="logo">
+
+        <div class="content">
+            <h1>Adicione plantas ao seu espaço de convivência</h1>
+            <p>As plantas são uma maneira barata de decorar seu espaço, adicionando cor e textura.</p>
+            <button type="button">Saiba Mais</button>
+        </div>
+
+    </div>
+    <div class="right-col">
+        <div class="slider">
+            <img src="img/pic-1.jpg" id="Slide">
+        </div>
+        <div class="slider-content">
+            <h2>Onde posso encontrar ideias para quartos pequenos?</h2>
+            <hr>
+            <br>
+            <p>Elas podem absorver poluentes e remover gases nocivos do ar. nenhuma casa<br> deveria ficar sem essas maravilhosas plantas. Projetar cômodos pequenos<br> apresenta um desafio completamente diferente.</p>
+            <div class="controller">
+                <img src="img/back.png" id="BackBtn">
+                <div class="vertical-line"></div>
+                <img src="img/next.png" id="NextBtn">
+            </div>
+        </div>
+    </div>
+   </div> 
+
+ <script>
+var Slide = document.getElementById("Slide");
+var BackBtn = document.getElementById("BackBtn");
+var NextBtn = document.getElementById("NextBtn");
+
+var slideimages = [
+    "img/pic-1.jpg",
+    "img/pic-2.jpg",
+    "img/pic-3.jpg",
+    "img/pic-4.jpg"
+];
+
+let i = 0;
+
+NextBtn.onclick = function(){
+    if(i < slideimages.length - 1){
+        i++;
+        Slide.src = slideimages[i];
+    }
+}
+
+BackBtn.onclick = function(){
+    if(i > 0){
+        i--;
+        Slide.src = slideimages[i];
+    }
+}
+</script>
+</body>
+</html>

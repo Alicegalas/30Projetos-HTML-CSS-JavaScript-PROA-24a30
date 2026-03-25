@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fae9fb;
+}
+
+.container{
+    max-width: 1050px;
+    width: 100%;
+    background: #fff;
+    border-radius: 30px;
+    margin: 0 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 20px;
+}
+
+.image-box{
+    max-width: 55%;
+}
+
+.image-box img{
+    width: 100%;
+    border-radius: 30px;
+}
+
+form{
+    width: 40%;
+    margin-right: 30px;
+}
+
+.topic{
+    font-size: 22px;
+    font-weight: 500;
+    color: rgb(255, 54, 88);
+    margin-bottom: 10px;
+}
+
+
+.input-box{
+    height: 50px;
+    width: 100%;
+    margin: 16px 0;
+    position: relative;
+}
+
+.input-box input{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    padding-left: 16px;
+    background: rgb(255, 152, 169);
+    border: 2px solid transparent;
+    color: #fff;
+
+}
+
+.input-box label,
+.message-box label{
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+    font-size: 14px;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label,
+.message-box textarea:focus ~ label,
+.message-box textarea:valid ~ label{
+    top: 0;
+    left: 12px;
+    font-size: 12px;
+    background: #fff;
+    color: rgb(255, 54, 88);
+    padding: 0 5px;
+}
+
+
+.message-box{
+    min-height: 100px;
+    position: relative;
+}
+
+.message-box textarea{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    resize: none;
+    border-radius: 10px;
+    padding: 10px;
+    outline: none;
+    border: 2px solid transparent;
+    background: rgb(255, 152, 169);
+    color: #fff
+}
+
+
+.input-box input[type="submit"]{
+    background: rgb(255, 54, 88);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.input-box input[type="submit"]:hover{
+    background: rgb(200, 30, 60);
+}
+
+
+@media (max-width: 900px){
+    .content{
+        flex-direction: column;
+    }
+
+    .image-box{
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    form{
+        width: 100%;
+        margin: 0;
+    }
+}

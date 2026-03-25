@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Karla", sans-serif;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-image: url(https://occ-0-8407-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTvudqFAYxijHInLTtLcj56Sb9isGNkupZhga_KsVESe4F05JExEbJMcDT-MqWrYF77E74WA50NIhIkAwq3l8CIA6-a-lgyVyk09.jpg?r=bb5);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top: 35px;
+    padding-left: 3%;
+    padding-right: 8%;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    padding-right: 10%;
+}
+img{
+    width: 100px;
+
+}
+nav ul li{
+    display: inline-block;
+list-style: none;
+margin: 10px 15px;
+}
+nav ul li a{
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.5s;
+}
+nav ul li a:hover{
+color: #05cc0f;
+}
+.login{
+    color: #000;
+    font-size: 18px;
+    margin-right: 15px;
+    text-decoration: none;
+}
+.cadastro{
+    color: #000;
+    text-decoration: none;
+    background: #05cc0f;
+    padding: 9px 25px;
+    border-radius: 20px;
+    font-size: 18px;
+}
+.content{
+    margin-top: 5%;
+    max-width: 600px;
+}
+.content h1{
+    font-size: 55px;
+}
+.content p{
+    margin-top: 10px;
+    line-height: 25px;
+    font-weight: 400;
+}
+.link{
+    margin-top: 30px;
+}
+.link .hire{
+    color: #000;
+    background: #05cc0f;
+    text-decoration: none;
+    padding: 9px 25px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+.link .hire:hover{
+color: #000;
+background: transparent;
+border: 1px solid #05cc0f;
+}

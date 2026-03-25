@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: paleturquoise;
+}
+
+
+.container{
+    position: relative;
+    width: 600px;   
+    height: 320px;   
+    padding: 35px;
+    border-radius: 25px;
+    background-image: url(https://img.freepik.com/fotos-gratis/fundo-fluido-de-textura-de-marmore-vermelho-e-rosa_23-2148097596.jpg?w=360);
+    background-size: cover;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+
+header,
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img{
+    width: 90px;
+    margin-right: 10px;
+}
+
+header .chip{
+    width: 90px;
+}
+
+
+h5{
+    color: #fff;
+    font-weight: 500;
+}
+
+h6{
+    color: #fff;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+
+.number{
+    margin-top: 1px;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.name{
+    margin-top: 25px;
+    font-size: 18px;
+}
+.card-details{
+    position: absolute;
+    bottom: 35px;
+    left: 35px;
+    right: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
